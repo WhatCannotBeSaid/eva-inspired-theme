@@ -75,8 +75,7 @@ by the same author as this theme:
 
 MIT requires its copyright notice and license text to travel with copies and
 substantial portions. The upstream repository carries them in its own LICENSE
-file; the full MIT text and the copyright line are section 1 of this
-repository's LICENSE. The file carries no notice of its own, and it is inlined into
+file; the full MIT text and copyright notice are in LICENSE-VENDORED-MIT.txt. The file carries no notice of its own, and it is inlined into
 the generated client.js, so if you redistribute the file or the bundle, carry this
 section with it.
 

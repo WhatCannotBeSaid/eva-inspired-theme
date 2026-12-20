@@ -13,7 +13,7 @@
     "neon",
     "eva-inspired-theme"
   ],
-  "license": "(MIT AND CC-BY-NC-SA-4.0 AND OFL-1.1)",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/WhatCannotBeSaid/eva-inspired-theme.git"
@@ -46,6 +46,7 @@
     }
   },
   "files": [
+    "LICENSE-VENDORED-MIT.txt",
     "index.js",
     "client.js",
     "cordis.patch.yml",
