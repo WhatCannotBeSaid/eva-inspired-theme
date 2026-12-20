@@ -1,57 +1,102 @@
-EVA-Inspired-Theme — licence
-============================
+Licensing by component
+======================
 
-This package is NOT covered by a single licence. It is a layer of our own code
-wrapped around third-party material, and the two do not share terms. Read this
-file together with NOTICE, which carries the full upstream texts.
+1. Original project code — MITNC-1.0
 
-The short version, in the order that decides what you may do:
+The license below covers original project code only. It does not replace the
+terms for project text, third-party artwork, fonts, or vendored code. See NOTICE
+and the README for existing terms on those materials.
 
-  * Our own code ......... MIT — use it, change it, ship it.
-  * Brand marks .......... CC BY-NC-SA 4.0 — credit, NO commercial use, share alike.
-  * Great Vibes font ..... SIL OFL 1.1.
-  * The wallpaper pair ... NOT distributed and NOT licensed here. Since 2026-10-09
-                           the two background images are third-party artwork that
-                           this repository does not carry; the tracked manifest
-                           links to them instead (D81), so a build paints them
-                           from wallhaven; see 2.3.
+Versions previously released under MIT remain available under their original terms.
 
-Because the brand marks forbid commercial use, THE PACKAGE AS A WHOLE IS NOT
-COMMERCIAL-USE. That restriction comes from section 2.2, not from the MIT grant
-in section 1. If you need a commercial-use build, remove the brand marks.
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
+Copyright (c) 2026 WhatCannotBeSaid
 
-1. Our own code — MIT
----------------------
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
 
-Everything in this package that we wrote ourselves — the host half (index.js),
-the client token and paint layers (src/), the build and check tooling (tools/),
-the vendored glue that assembles them, and the documentation in docs/ — is
-released under the MIT licence below.
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
 
-  Copyright (c) 2026 WhatCannotBeSaid
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
 
-  Permission is hereby granted, free of charge, to any person obtaining a copy
-  of this software and associated documentation files (the "Software"), to deal
-  in the Software without restriction, including without limitation the rights
-  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-  copies of the Software, and to permit persons to whom the Software is
-  furnished to do so, subject to the following conditions:
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
 
-  The above copyright notice and this permission notice shall be included in
-  all copies or substantial portions of the Software.
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
 
-  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-  SOFTWARE.
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
 
-This MIT grant does not extend to any file described in section 2. Where a file
-is listed in section 2, that file's own terms govern it.
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
 
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
 
 2. Bundled third-party material
 -------------------------------
@@ -129,26 +174,16 @@ is listed in section 2, that file's own terms govern it.
 3. What comes from where
 ------------------------
 
-  index.js, src/, tools/, docs/, cordis.patch.yml ... MIT (section 1)
-  client.js ......................................... MIT (generated from src/, not tracked)
+  index.js, src/, tools/, docs/, cordis.patch.yml ... MITNC-1.0 (section 1)
+  client.js ......................................... mixed (see sections 1–3; generated, not tracked)
   build/great-vibes-latin.woff2 ..................... OFL 1.1 (2.1)
   build/great-vibes-OFL.txt ......................... OFL 1.1 text
   build/brand-mark*.png, build/brand-mark.jpg ....... CC BY-NC-SA 4.0 (2.2)
   the wallpaper pair ................................ NOT distributed, hotlinked (2.3)
 
-Vendored code. Two files are byte-for-byte copies of code from other plugins, not
-written for this theme:
-
-  build/plugin-toggle.js ....... dsh-disable-unofficial-plugins, MIT
-                                 https://github.com/WhatCannotBeSaid/dsh-disable-unofficial-plugins
-  build/session-eva-status.js .. dsh-session-eva-status v0.1.0, MIT
-                                 https://github.com/WhatCannotBeSaid/dsh-session-eva-status
-
-Both upstreams are MIT, whose notice has to travel with copies and substantial
-portions. NOTICE section 3 carries both entries, and the MIT text with its
-copyright line is section 1 of this file. The two files are also inlined into the
-generated client.js, so that notice belongs with the bundle and not only with the
-two source files. Keep it if you redistribute either file or the bundle.
+Vendored code. build/session-eva-status.js (also embedded in the generated
+client.js) retains the MIT license of the vendored copy; see NOTICE section 3
+and LICENSE-VENDORED-MIT.txt. build/plugin-toggle.js is no longer shipped.
 
 The CC BY-NC-SA 4.0 legal text for section 2.2 ships with this repository as
 LICENSE-CC-BY-NC-SA-4.0.txt; the canonical copy is
