@@ -1,6 +1,6 @@
 # EVA-Inspired-Theme
 
-[![Licence: MIT + CC BY-NC-SA 4.0](https://img.shields.io/badge/licence-MIT%20%2B%20CC--BY--NC--SA%204.0-yellow.svg)](#许可)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Unofficial fan work](https://img.shields.io/badge/project-unofficial_fan_work-blue.svg)](#同人作品与署名)
 
 [English](README.md) | 中文
@@ -194,14 +194,14 @@ npm run verify
 
 | 部分 | 许可 | 对你要求什么 |
 |---|---|---|
-| 我们的代码 —— `index.js`、`src/`、`tools/`、`client.js` | MIT | 保留版权与许可声明。代码的商业使用没问题。 |
+| 我们的代码 —— `index.js`、`src/`、`tools/`、`client.js` | MITNC-1.0 | 保留版权与许可声明。代码的商业使用没问题。 |
 | 项目文本 —— 本 README、`docs/`、`NOTICE`、`LICENSE` | CC BY-NC-SA 4.0 | 署名、附上许可链接、注明改动、保持非商业、相同方式共享。 |
 | 品牌标记 —— `build/whale-maid-small-monochrome-diagonal.svg`、`build/brand-mark*.png`、`build/brand-mark.jpg` | CC BY-NC-SA 4.0 | 条款同上，且这是第三方画作：见下文。 |
 | 字体 —— `build/great-vibes-latin.woff2` | SIL OFL 1.1 | 保留声明；不要单独售卖该字体。 |
 | 内联的那一半 —— `build/session-eva-status.js` | MIT（同作者的另一个插件） | 声明要保留；它同样被内联进 `client.js`。 |
 | 两张背景壁纸 | **外链热链，不随包分发，此处不授权。** | 本项目不向你授予它们的任何权利；下文的署名仅为出处标注。 |
 
-因为品牌标记禁止商业使用，**整个包不得用于商业用途**。单看 MIT 部分的代码不受此限；若你需要商业用途的构建，去掉品牌标记即可。
+因为品牌标记禁止商业使用，**整个包不得用于商业用途**。单看 MITNC-1.0 部分的代码不受此限；若你需要商业用途的构建，去掉品牌标记即可。
 
 完整条款：[LICENSE](LICENSE)。上游文本与逐文件署名：[NOTICE](NOTICE)。CC BY-NC-SA 4.0 法律文本随包发布为 [LICENSE-CC-BY-NC-SA-4.0.txt](LICENSE-CC-BY-NC-SA-4.0.txt)，亦见 <https://creativecommons.org/licenses/by-nc-sa/4.0/>。
 
