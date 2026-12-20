@@ -1,6 +1,6 @@
 # EVA-Inspired-Theme
 
-[![Licence: MIT + CC BY-NC-SA 4.0](https://img.shields.io/badge/licence-MIT%20%2B%20CC--BY--NC--SA%204.0-yellow.svg)](#licence)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Unofficial fan work](https://img.shields.io/badge/project-unofficial_fan_work-blue.svg)](#fan-work-and-attribution)
 
 English | [中文](README.zh.md)
@@ -299,7 +299,7 @@ without licensing them. No trademark rights are granted here.
 
 | Part | Licence | What it asks of you |
 |---|---|---|
-| Our code — `index.js`, `src/`, `tools/`, `client.js` | MIT | Keep the copyright and licence notice. Commercial use of the code is fine. |
+| Our code — `index.js`, `src/`, `tools/`, `client.js` | MITNC-1.0 | Keep the copyright and licence notice. Commercial use of the code is fine. |
 | Project text — this README, `docs/`, `NOTICE`, `LICENSE` | CC BY-NC-SA 4.0 | Credit, link the licence, note changes, keep it non-commercial, share alike. |
 | Brand marks — `build/whale-maid-small-monochrome-diagonal.svg`, `build/brand-mark*.png`, `build/brand-mark.jpg` | CC BY-NC-SA 4.0 | Same terms, and this is third-party artwork: see below. |
 | Font — `build/great-vibes-latin.woff2` | SIL OFL 1.1 | Keep the notice; do not sell the font on its own. |
@@ -307,7 +307,7 @@ without licensing them. No trademark rights are granted here.
 | The two background wallpapers | **Hotlinked, not distributed, not licensed here.** | This project grants you no rights in them; the credits below are attribution only. |
 
 Because the brand marks forbid commercial use, **the package as a whole may not
-be used commercially**. The MIT code on its own is not restricted; drop the brand
+be used commercially**. The MITNC-1.0 code on its own is not restricted; drop the brand
 marks if you need a commercial-use build.
 
 Full terms: [LICENSE](LICENSE). Upstream texts and per-file credits:
